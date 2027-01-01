@@ -1,8 +1,8 @@
-# harjeet-blue.github.io
+# Harjeet Singh Yadav — Personal Website
+
+**Live Website:** [https://harjeet-blue.github.io/](https://harjeet-blue.github.io/)
 
 Personal portfolio website for **Harjeet Singh Yadav** — Software Engineer III at Google (Cloud Console Intelligence Team).
-
-Live site: [https://harjeet-blue.github.io](https://harjeet-blue.github.io)
 
 ## Architecture
 
