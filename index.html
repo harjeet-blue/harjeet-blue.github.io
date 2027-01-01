@@ -3,251 +3,815 @@
 
 <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-    <meta name="description" content="" />
-    <meta name="author" content="" />
-    <title>Harjeet-Personal Website</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Harjeet Singh Yadav — Software Engineer III at Google</title>
+    <meta name="description"
+        content="Harjeet Singh Yadav is a Software Engineer III at Google leading AI-powered telemetry analysis and agentic workflows for Google Cloud. B.Tech in CS & AI from IIIT Delhi." />
+    <meta name="author" content="Harjeet Singh Yadav" />
+    <meta name="theme-color" content="#FAF9F6" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0E1117" media="(prefers-color-scheme: dark)" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Harjeet Singh Yadav — Software Engineer III at Google" />
+    <meta property="og:description"
+        content="Leading AI-powered telemetry analysis and agentic workflows for Google Cloud. Previously led frontend engineering for Google Cloud Storage Console (1M+ MAU)." />
+    <meta property="og:url" content="https://harjeet-blue.github.io/" />
+    <meta property="og:image" content="https://harjeet-blue.github.io/assets/img/profilepic2.jpg" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:site" content="@harjeet_singh_7" />
+    <meta name="twitter:title" content="Harjeet Singh Yadav — Software Engineer III at Google" />
+    <meta name="twitter:description"
+        content="Software Engineer III at Google (Cloud Console Intelligence). AI agents, Google Cloud, and large-scale engineering systems." />
+    <meta name="twitter:image" content="https://harjeet-blue.github.io/assets/img/profilepic2.jpg" />
+
+    <link rel="canonical" href="https://harjeet-blue.github.io/" />
     <link rel="icon" type="image/x-icon" href="assets/img/favicon.ico" />
-    <!-- Font Awesome icons (free version)-->
-    <script src="https://use.fontawesome.com/releases/v6.3.0/js/all.js" crossorigin="anonymous"></script>
-    <!-- Google fonts-->
-    <link href="https://fonts.googleapis.com/css?family=Saira+Extra+Condensed:500,700" rel="stylesheet"
-        type="text/css" />
-    <link href="https://fonts.googleapis.com/css?family=Muli:400,400i,800,800i" rel="stylesheet" type="text/css" />
-    <!-- Core theme CSS (includes Bootstrap)-->
-    <link href="css/styles.css" rel="stylesheet" />
+
+    <!-- Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap"
+        rel="stylesheet" />
+
+    <!-- Apply saved theme before first paint to prevent flash -->
+    <script>
+        (function () {
+            try {
+                var saved = localStorage.getItem('theme');
+                if (saved === 'dark' || saved === 'light') {
+                    document.documentElement.setAttribute('data-theme', saved);
+                }
+            } catch (e) {
+                /* ignore storage errors */
+            }
+        })();
+    </script>
+
+    <link rel="stylesheet" href="css/styles.css" />
 </head>
 
-<body id="page-top">
-    <!-- Navigation-->
-    <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top" id="sideNav">
-        <a class="navbar-brand js-scroll-trigger" href="#page-top">
-            <span class="d-block d-lg-none">Harjeet Singh Yadav</span>
-            <span class="d-none d-lg-block"><img class="img-fluid img-profile rounded-circle mx-auto mb-2"
-                    src="assets/img/profilepic2.jpg" alt="..." /></span>
-        </a>
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive"
-            aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation"><span
-                class="navbar-toggler-icon"></span></button>
-        <div class="collapse navbar-collapse" id="navbarResponsive">
-            <ul class="navbar-nav">
-                <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#about">About</a></li>
-                <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#experience">Experience</a></li>
-                <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#education">Education</a></li>
-                <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#skills">Skills</a></li>
-                <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#interests">Interests</a></li>
-                <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#awards">Awards</a></li>
-            </ul>
+<body id="top">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header" id="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="#top" aria-label="Harjeet Singh Yadav — Home">
+                <span class="brand-name">Harjeet Singh Yadav</span>
+            </a>
+
+            <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+                <ul class="nav-list">
+                    <li><a class="nav-link" href="#experience">Experience</a></li>
+                    <li><a class="nav-link" href="#projects">Projects</a></li>
+                    <li><a class="nav-link" href="#skills">Skills</a></li>
+                    <li><a class="nav-link" href="#education">Education</a></li>
+                    <li><a class="nav-link" href="#achievements">Achievements</a></li>
+                    <li><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <button type="button" class="icon-btn" id="theme-toggle" aria-label="Switch to dark theme"
+                    aria-pressed="false" title="Toggle color theme">
+                    <svg class="icon icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+                    </svg>
+                    <svg class="icon icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <circle cx="12" cy="12" r="4" />
+                        <path
+                            d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+                    </svg>
+                </button>
+
+                <button type="button" class="icon-btn nav-toggle" id="nav-toggle" aria-label="Open navigation menu"
+                    aria-controls="mobile-menu" aria-expanded="false">
+                    <svg class="icon icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <line x1="4" y1="7" x2="20" y2="7" />
+                        <line x1="4" y1="12" x2="20" y2="12" />
+                        <line x1="4" y1="17" x2="20" y2="17" />
+                    </svg>
+                    <svg class="icon icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <line x1="18" y1="6" x2="6" y2="18" />
+                        <line x1="6" y1="6" x2="18" y2="18" />
+                    </svg>
+                </button>
+            </div>
         </div>
-    </nav>
-    <!-- Page Content-->
-    <div class="container-fluid p-0">
-        <!-- About-->
-        <section class="resume-section" id="about">
-            <div class="resume-section-content">
-                <h1 class="mb-0">
-                    Harjeet
-                    <span class="text-primary">Singh Yadav</span>
-                </h1>
-                <div class="subheading mb-5">
-                    Incoming Google SWE · Computer Science Undergrad at IIIT Delhi · new delhi ·
-                    <a href="mailto:harjeetskyblue@gmail.com">harjeetskyblue@gmail.com</a>
-                </div>
-                <p class="lead mb-5">Majoring in Computer Science and Artificial Intelligence | Interested in Machine
-                    Learning, problem-solving, Competitive Programming | Proficient in C, C++, Java, and Python | Strong
-                    knowledge of Data Structure and Algorithms, Computer Architecture, OOP's Paradigm, Operating Systems
-                </p>
-                <div class="social-icons">
-                    <a class="social-icon" href="https://www.linkedin.com/in/harjeet-singh-yadav/"><i
-                            class="fab fa-linkedin-in"></i></a>
-                    <a class="social-icon" href="https://github.com/harjeet-blue"><i class="fab fa-github"></i></a>
-                    <a class="social-icon" href="https://twitter.com/harjeet_singh_7"><i class="fab fa-twitter"></i></a>
-                    <a class="social-icon" href="https://www.instagram.com/harjeet_skyblue?igsh=MWJwYzQ0dDBwNml3OQ=="><i
-                            class="fab fa-instagram"></i></a>
-                </div>
-            </div>
-        </section>
-        <hr class="m-0" />
-        <!-- Experience-->
-        <section class="resume-section" id="experience">
-            <div class="resume-section-content">
-                <h2 class="mb-5">Experience</h2>
-                <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
-                    <div class="flex-grow-1">
-                        <h3 class="mb-0">Software Engineer Intern</h3>
-                        <div class="subheading mb-3">Google</div>
-                        <p>Worked with the Google Cloud Storage Metering team to develop a system automating the
-                            onboarding process for new regions. Significantly enhanced team efficiency by optimizing
-                            onboarding procedures. Created a streamlined solution to generate necessary SKUs, metrics,
-                            and pricing, reducing
-                            onboarding time from weeks to minutes while eliminating manual errors. Wrote advanced unit
-                            tests to ensure code integrity and
-                            followed proper design patterns. Leveraged Python programming, protocol buffers, YAML files,
-                            and OOP principles to ensure a
-                            modular and maintainable solution.Acquired valuable insights into Google Cloud Storage
-                            architecture, pricing models, and
-                            billing processes.</p>
-                    </div>
-                    <div class="flex-shrink-0"><span class="text-primary">May 2023 - August 2023</span></div>
-                </div>
-                <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
-                    <div class="flex-grow-1">
-                        <h3 class="mb-0">Active Learning and Teaching - IIIT Delhi</h3>
-                        <div class="subheading mb-3">Machine Learning Intern</div>
-                        <p>Implemented feature of Auto-grading of short text quizzes using Natural Language Processing techniques like sentence similarity in
-                            the open source ALT app, a mobile App that allows active learning through instant quizzes and feedback during lectures.</p>
-                    </div>
-                    <div class="flex-shrink-0"><span class="text-primary">November 2022 - April 2023</span></div>
-                </div>
-                <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
-                    <div class="flex-grow-1">
-                        <h3 class="mb-0">High performance Computing Lab - IIIT Delhi</h3>
-                        <div class="subheading mb-3">Software Engineer Intern</div>
-                        <p>Implemented a framework to access hardware performance counters using LIKWID APIs for the analysis of hardware performance
-                            parameters like Instruction retired, L2-cache miss, L3-cache miss, energy, false sharing rate etc.</p>
-                    </div>
-                    <div class="flex-shrink-0"><span class="text-primary">May 2022 - July 2022</span></div>
-                </div>
-                <!-- <div class="d-flex flex-column flex-md-row justify-content-between">
-                    <div class="flex-grow-1">
-                        <h3 class="mb-0">Web Design Intern</h3>
-                        <div class="subheading mb-3">Shout! Media Productions</div>
-                        <p>Collaboratively administrate empowered markets via plug-and-play networks. Dynamically
-                            procrastinate B2C users after installed base benefits. Dramatically visualize customer
-                            directed convergence without revolutionary ROI.</p>
-                    </div>
-                    <div class="flex-shrink-0"><span class="text-primary">September 2008 - June 2010</span></div>
-                </div> -->
-            </div>
-        </section>
-        <hr class="m-0" />
-        <!-- Education-->
-        <section class="resume-section" id="education">
-            <div class="resume-section-content">
-                <h2 class="mb-5">Education</h2>
-                <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
-                    <div class="flex-grow-1">
-                        <h3 class="mb-0">Indraprastha Institute of information Technology, New Delhi</h3>
-                        <div class="subheading mb-3">Bachelor of Technology</div>
-                        <div>Computer Science and Artificial Intelligence</div>
-                        <p>CGPA: 8.83/10</p>
-                    </div>
-                    <div class="flex-shrink-0"><span class="text-primary">July 2020 -  Present</span></div>
-                </div>
-                <div class="d-flex flex-column flex-md-row justify-content-between">
-                    <div class="flex-grow-1">
-                        <h3 class="mb-0">Army Public School Shankar Vihar, New Delhi</h3>
-                        <div class="subheading mb-3">10th and 12th grade</div>
-                        <p>10th:    CGPA: 10/10</p>
-                        <p>12th:    CGPA: 94.4%</p>
-                    </div>
-                    <div class="flex-shrink-0"><span class="text-primary">April 2015 - April 2019</span></div>
-                </div>
-            </div>
-        </section>
-        <hr class="m-0" />
-        <!-- Skills-->
-        <section class="resume-section" id="skills">
-            <div class="resume-section-content">
-                <h2 class="mb-5">Skills</h2>
-                <div class="subheading mb-3">Programming Languages & Tools</div>
-                <ul class="list-inline dev-icons">
-                    <li class="list-inline-item"><i class="fab fa-html5"></i></li>
-                    <li class="list-inline-item"><i class="fab fa-cuttlefish"></i></li>
-                    <li class="list-inline-item"><i class="fab fa-python"></i></li>
-                    <li class="list-inline-item"><i class="fab fa-java"></i></li>
-                    <li class="list-inline-item"><img src="assets/img/cplusplus.svg" alt="C++" height="50" width="50">
-                    </li>
-                    <li class="list-inline-item"><i class="fab fa-github"></i></li>
-                    <!-- <li class="list-inline-item"><i class="fab fa-vscode"></i></li> -->
-                </ul>
-                <div class="subheading mb-3">Workflow</div>
-                <ul class="fa-ul mb-0">
-                    <li>
-                        <span class="fa-li"><i class="fas fa-check"></i></span>
-                        Machine Learning, Deep Learning, Data Science, Image Processing
-                    </li>
-                    <li>
-                        <span class="fa-li"><i class="fas fa-check"></i></span>
-                        Software Development, Object-Oriented Programming
-                    </li>
-                    <li>
-                        <span class="fa-li"><i class="fas fa-check"></i></span>
-                        Unit Testing
-                    </li>
-                    <li>
-                        <span class="fa-li"><i class="fas fa-check"></i></span>
-                        Competitive Programming
-                    </li>
+
+        <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile navigation" hidden>
+            <div class="container">
+                <ul class="mobile-nav-list">
+                    <li><a class="mobile-nav-link" href="#experience">Experience</a></li>
+                    <li><a class="mobile-nav-link" href="#projects">Projects</a></li>
+                    <li><a class="mobile-nav-link" href="#skills">Skills</a></li>
+                    <li><a class="mobile-nav-link" href="#education">Education</a></li>
+                    <li><a class="mobile-nav-link" href="#achievements">Achievements</a></li>
+                    <li><a class="mobile-nav-link" href="#contact">Contact</a></li>
                 </ul>
             </div>
-        </section>
-        <hr class="m-0" />
-        <!-- Interests-->
-        <section class="resume-section" id="interests">
-            <div class="resume-section-content">
-                <h2 class="mb-5">Interests</h2>
-                <p>Besides tech stuff, I enjoy playing various sports. Outdoors, I play cricket, basketball, volleyball,
-                    and football. Basketball is my top pick.
-                    For indoor games, I like foosball, chess, and pool.
-                    These activities are not just for fun; they contribute to my overall development. Whether it's the
-                    teamwork in basketball or the strategy in chess, each game adds a unique aspect to my leisure.
-                </p>
-                <p class="mb-0">In addition to sports, I also indulge in a variety of hobbies, including painting,
-                    extended sessions of watching movies and series, and listening to music,
-                    with a particular fondness for rock, pop, hip-hop, and electronic genres.</p>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <!-- Hero / Overview -->
+        <section class="hero" id="about" aria-labelledby="hero-heading">
+            <div class="container">
+                <div class="hero-grid">
+                    <div class="hero-copy">
+                        <h1 id="hero-heading">Harjeet Singh Yadav</h1>
+                        <p class="hero-role">
+                            <span class="hero-role-primary">Software Engineer III at <strong>Google</strong></span>
+                            <span class="hero-role-meta">Cloud Console Intelligence &middot; Hyderabad, India</span>
+                        </p>
+                        <p class="hero-summary">
+                            Software Engineer III at Google leading AI-powered telemetry analysis and agentic workflows
+                            for Google Cloud. Previously led frontend engineering for Google Cloud Storage Console
+                            (1M+ monthly active users) and Storage Batch Operations across billions of cloud objects.
+                            B.Tech in Computer Science &amp; AI from IIIT Delhi.
+                        </p>
+
+                        <div class="hero-actions">
+                            <a class="btn btn-primary" href="mailto:harjeet20561@iiitd.ac.in">
+                                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"
+                                    aria-hidden="true">
+                                    <rect x="2" y="4" width="20" height="16" rx="2" />
+                                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                                </svg>
+                                <span>Get in touch</span>
+                            </a>
+
+                            <button type="button" class="btn btn-secondary copy-email-btn" id="hero-copy-email"
+                                data-copy-email="harjeet20561@iiitd.ac.in"
+                                aria-label="Copy harjeet20561@iiitd.ac.in to clipboard">
+                                <svg class="icon icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"
+                                    aria-hidden="true">
+                                    <rect x="9" y="9" width="13" height="13" rx="2" ry="2" />
+                                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+                                </svg>
+                                <svg class="icon icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <polyline points="20 6 9 17 4 12" />
+                                </svg>
+                                <span class="copy-label">Copy email</span>
+                            </button>
+
+                            <div class="social-row" aria-label="Social profiles">
+                                <a class="social-link" href="https://www.linkedin.com/in/harjeet-singh-yadav/"
+                                    target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                                    <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                        <path
+                                            d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+                                    </svg>
+                                </a>
+                                <a class="social-link" href="https://github.com/harjeet-blue" target="_blank"
+                                    rel="noopener noreferrer" aria-label="GitHub">
+                                    <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                        <path
+                                            d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z" />
+                                    </svg>
+                                </a>
+                                <a class="social-link" href="https://twitter.com/harjeet_singh_7" target="_blank"
+                                    rel="noopener noreferrer" aria-label="X (Twitter)">
+                                    <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                        <path
+                                            d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+                                    </svg>
+                                </a>
+                                <a class="social-link"
+                                    href="https://www.instagram.com/harjeet_skyblue?igsh=MWJwYzQ0dDBwNml3OQ=="
+                                    target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"
+                                        aria-hidden="true">
+                                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                                        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <figure class="hero-portrait">
+                        <div class="portrait-frame">
+                            <img src="assets/img/profilepic2.jpg" alt="Portrait of Harjeet Singh Yadav" width="714"
+                                height="714" decoding="async" fetchpriority="high" />
+                        </div>
+                        <figcaption class="portrait-caption">
+                            <span>Hyderabad, IN</span>
+                            <span>IIIT Delhi &rsquo;24</span>
+                        </figcaption>
+                    </figure>
+                </div>
+
+                <!-- Editorial Typographic Impact Strip -->
+                <dl class="impact-strip" aria-label="Key career highlights">
+                    <div class="impact-item">
+                        <dt class="impact-value">1M+</dt>
+                        <dd class="impact-label">
+                            <strong>Monthly Active Users</strong>
+                            <span>Google Cloud Storage Console</span>
+                        </dd>
+                    </div>
+                    <div class="impact-item">
+                        <dt class="impact-value">100%</dt>
+                        <dd class="impact-label">
+                            <strong>Engineering Adoption</strong>
+                            <span>AI telemetry agents across 3 teams (~40 engineers)</span>
+                        </dd>
+                    </div>
+                    <div class="impact-item">
+                        <dt class="impact-value">Weeks &rarr; Mins</dt>
+                        <dd class="impact-label">
+                            <strong>Region Onboarding</strong>
+                            <span>Google Cloud SKU &amp; pricing automation</span>
+                        </dd>
+                    </div>
+                    <div class="impact-item">
+                        <dt class="impact-value">#697</dt>
+                        <dd class="impact-label">
+                            <strong>Global Rank</strong>
+                            <span>Google Kick Start Round F 2022</span>
+                        </dd>
+                    </div>
+                </dl>
             </div>
         </section>
-        <hr class="m-0" />
-        <!-- Awards-->
-        <section class="resume-section" id="awards">
-            <div class="resume-section-content">
-                <h2 class="mb-5">Awards & Extracurricular</h2>
-                <ul class="fa-ul mb-0">
-                    <li>
-                        <span class="fa-li"><i class="fas fa-trophy text-warning"></i></span>
-                        Global Rank :- 697, Google Kickstart Round F 2022
+
+        <!-- Experience -->
+        <section class="section" id="experience" aria-labelledby="experience-heading">
+            <div class="container">
+                <div class="section-header" data-reveal>
+                    <span class="section-index" aria-hidden="true">01</span>
+                    <h2 id="experience-heading">Experience</h2>
+                </div>
+
+                <ol class="timeline">
+                    <li class="timeline-item" data-reveal>
+                        <div class="timeline-meta">
+                            <time class="timeline-date">Mar 2026 &ndash; Present</time>
+                            <span class="timeline-location">Hyderabad, India</span>
+                        </div>
+                        <div class="timeline-content">
+                            <header class="entry-header">
+                                <h3>Software Engineer III <span class="entry-org">&middot; Google</span></h3>
+                                <p class="entry-team">Cloud Console Intelligence Team</p>
+                            </header>
+                            <ul class="entry-bullets">
+                                <li>Leading the development of an AI-powered telemetry analysis platform automating
+                                    telemetry validation and usage metric analysis across Google Cloud engineering
+                                    workflows.</li>
+                                <li>Built AI agents using Python Agent Development Kit (ADK) and prompt engineering,
+                                    achieving 100% adoption across three engineering teams (~40 engineers) while
+                                    significantly reducing manual engineering effort.</li>
+                                <li>Driving technical design, implementation, milestone planning, rollout, and mentoring
+                                    engineers through design reviews and code reviews.</li>
+                                <li>Partnering with Product Managers, UX Designers, and Backend Engineers to deliver
+                                    scalable AI capabilities through reusable engineering components.</li>
+                            </ul>
+                            <ul class="tag-list" aria-label="Technologies used">
+                                <li>Python</li>
+                                <li>Python ADK</li>
+                                <li>LLM Applications</li>
+                                <li>Prompt Engineering</li>
+                                <li>BigQuery</li>
+                                <li>AI Agents</li>
+                            </ul>
+                        </div>
                     </li>
-                    <li>
-                        <span class="fa-li"><i class="fas fa-trophy text-warning"></i></span>
-                        Perfect GPA courses:- Operation Systems, Computer Networks, Computer Organisation, Probability & Statistics, Maltivariate Calculus, Digital image Processing
+
+                    <li class="timeline-item" data-reveal>
+                        <div class="timeline-meta">
+                            <time class="timeline-date">Jul 2024 &ndash; Mar 2026</time>
+                            <span class="timeline-location">Hyderabad, India</span>
+                        </div>
+                        <div class="timeline-content">
+                            <header class="entry-header">
+                                <h3>Software Engineer II <span class="entry-org">&middot; Google</span></h3>
+                                <p class="entry-team">Cloud Storage Console Team</p>
+                            </header>
+                            <ul class="entry-bullets">
+                                <li>Led frontend development for Google Cloud Storage Console serving over 1M monthly
+                                    active users.</li>
+                                <li>Owned end-to-end development of Storage Batch Operations&mdash;from architecture and
+                                    GraphQL integration to production launch&mdash;enabling bulk operations across
+                                    billions of cloud storage objects.</li>
+                                <li>Built scalable cloud experiences using Angular, TypeScript, Java, and GraphQL while
+                                    improving performance, reliability, and maintainability.</li>
+                                <li>Developed reusable UI components, integration tests, and CI/CD workflows in close
+                                    collaboration with backend engineers, UX designers, and product managers.</li>
+                            </ul>
+                            <ul class="tag-list" aria-label="Technologies used">
+                                <li>Angular</li>
+                                <li>TypeScript</li>
+                                <li>Java</li>
+                                <li>GraphQL</li>
+                                <li>CI/CD</li>
+                                <li>Integration Testing</li>
+                            </ul>
+                        </div>
                     </li>
-                    <li>
-                        <span class="fa-li"><i class="fas fa-trophy text-warning"></i></span>
-                        1
-                        <sup>st</sup>
-                        Place - Army Pulic School - Maths Olympiad
+
+                    <li class="timeline-item" data-reveal>
+                        <div class="timeline-meta">
+                            <time class="timeline-date">May 2023 &ndash; Aug 2023</time>
+                            <span class="timeline-location">Hyderabad, India</span>
+                        </div>
+                        <div class="timeline-content">
+                            <header class="entry-header">
+                                <h3>Software Engineer Intern <span class="entry-org">&middot; Google</span></h3>
+                                <p class="entry-team">Cloud Storage Metering Team</p>
+                            </header>
+                            <ul class="entry-bullets">
+                                <li>Automated Google Cloud region onboarding by developing production-quality automation
+                                    to generate SKUs, metrics, and pricing configurations.</li>
+                                <li>Reduced onboarding time from weeks to minutes using Python, Protocol Buffers, and
+                                    YAML while eliminating repetitive manual engineering effort.</li>
+                                <li>Developed reusable automation, comprehensive unit tests, and maintainable software
+                                    following production design patterns.</li>
+                            </ul>
+                            <ul class="tag-list" aria-label="Technologies used">
+                                <li>Python</li>
+                                <li>Protocol Buffers</li>
+                                <li>YAML</li>
+                                <li>Unit Testing</li>
+                            </ul>
+                        </div>
                     </li>
-                    <li>
-                        <span class="fa-li"><i class="fas fa-trophy text-warning"></i></span>
-                        10
-                        <sup>th</sup>
-                        Place - Zonal South West Delhi - National Science Olympiad
+
+                    <li class="timeline-item" data-reveal>
+                        <div class="timeline-meta">
+                            <time class="timeline-date">Nov 2022 &ndash; Apr 2023</time>
+                            <span class="timeline-location">New Delhi, India</span>
+                        </div>
+                        <div class="timeline-content">
+                            <header class="entry-header">
+                                <h3>Machine Learning Intern <span class="entry-org">&middot; Applied Language
+                                        Technologies (ALT), IIIT Delhi</span></h3>
+                            </header>
+                            <ul class="entry-bullets">
+                                <li>Developed an automatic grading system for short-answer quizzes using NLP techniques
+                                    (sentence similarity) in the open-source ALT mobile learning app.</li>
+                            </ul>
+                            <div class="entry-links">
+                                <a class="inline-ext-link" href="https://github.com/Active-Learning-and-Teaching/ALT"
+                                    target="_blank" rel="noopener noreferrer">
+                                    <span>View repository</span>
+                                    <svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"
+                                        aria-hidden="true">
+                                        <path d="M7 17 17 7M7 7h10v10" />
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
                     </li>
-                    <li>
-                        <span class="fa-li"><i class="fas fa-trophy text-warning"></i></span>
-                        1
-                        <sup>st</sup>
-                        Place - Army Public School - 10th Grade
+
+                    <li class="timeline-item" data-reveal>
+                        <div class="timeline-meta">
+                            <time class="timeline-date">May 2022 &ndash; Jul 2022</time>
+                            <span class="timeline-location">New Delhi, India</span>
+                        </div>
+                        <div class="timeline-content">
+                            <header class="entry-header">
+                                <h3>Software Engineering Intern <span class="entry-org">&middot; High Performance
+                                        Computing Lab, IIIT Delhi</span></h3>
+                            </header>
+                            <ul class="entry-bullets">
+                                <li>Built a hardware performance analysis and profiling framework using LIKWID APIs
+                                    (instructions retired, L2/L3 cache misses, energy, false sharing rate).</li>
+                            </ul>
+                            <div class="entry-links">
+                                <a class="inline-ext-link" href="https://github.com/harjeet-blue/Summer-IP-HPC-lab"
+                                    target="_blank" rel="noopener noreferrer">
+                                    <span>View repository</span>
+                                    <svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"
+                                        aria-hidden="true">
+                                        <path d="M7 17 17 7M7 7h10v10" />
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
                     </li>
-                    <li>
-                        <span class="fa-li"><i class="fas fa-trophy text-warning"></i></span>
-                        2
-                        <sup>nd</sup>
-                        Place - Army Public School - 12th Grade
-                    </li>
-                    <li>
-                        <span class="fa-li"><i class="fas fa-trophy text-warning"></i></span>
-                        Qualified for CBSE clusters games 2019, Northen zone - for handball sport
-                    </li>
-                </ul>
+                </ol>
             </div>
         </section>
-    </div>
-    <!-- Bootstrap core JS-->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
-    <!-- Core theme JS-->
-    <script src="js/scripts.js"></script>
+
+        <!-- Projects -->
+        <section class="section" id="projects" aria-labelledby="projects-heading">
+            <div class="container">
+                <div class="section-header" data-reveal>
+                    <span class="section-index" aria-hidden="true">02</span>
+                    <h2 id="projects-heading">Selected Projects</h2>
+                </div>
+
+                <div class="projects-grid">
+                    <article class="project-card" data-reveal>
+                        <div class="project-body">
+                            <h3>Hateful Meme Detection</h3>
+                            <p>
+                                Multimodal deep learning model combining computer vision and NLP to detect hateful memes
+                                on the Hateful Memes Challenge dataset.
+                            </p>
+                        </div>
+                        <div class="project-footer">
+                            <ul class="tag-list" aria-label="Project technologies">
+                                <li>Python</li>
+                                <li>Deep Learning</li>
+                                <li>Computer Vision</li>
+                                <li>NLP</li>
+                            </ul>
+                            <div class="project-links">
+                                <a class="inline-ext-link"
+                                    href="https://github.com/harjeet-blue/Multimodal-hateful-meme-detection"
+                                    target="_blank" rel="noopener noreferrer">
+                                    <span>GitHub</span>
+                                    <svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"
+                                        aria-hidden="true">
+                                        <path d="M7 17 17 7M7 7h10v10" />
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-reveal>
+                        <div class="project-body">
+                            <h3>Po-I-See (Privacy Policy Reader)</h3>
+                            <p>
+                                NLP-powered privacy policy reader that extracts and summarizes key clauses so users can
+                                understand complex privacy policies clearly.
+                            </p>
+                        </div>
+                        <div class="project-footer">
+                            <ul class="tag-list" aria-label="Project technologies">
+                                <li>Python</li>
+                                <li>NLP</li>
+                                <li>Information Retrieval</li>
+                            </ul>
+                            <div class="project-links">
+                                <a class="inline-ext-link"
+                                    href="https://github.com/varun20482/Information_Retrieval_Project" target="_blank"
+                                    rel="noopener noreferrer">
+                                    <span>GitHub</span>
+                                    <svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"
+                                        aria-hidden="true">
+                                        <path d="M7 17 17 7M7 7h10v10" />
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-reveal>
+                        <div class="project-body">
+                            <h3>Will Hero Game</h3>
+                            <p>
+                                JavaFX action-arcade game engineered with MVC architecture, object-oriented design,
+                                unified delta-time physics, and JUnit 5 tests.
+                            </p>
+                        </div>
+                        <div class="project-footer">
+                            <ul class="tag-list" aria-label="Project technologies">
+                                <li>Java</li>
+                                <li>JavaFX</li>
+                                <li>MVC</li>
+                                <li>Maven</li>
+                            </ul>
+                            <div class="project-links">
+                                <a class="inline-ext-link" href="https://github.com/harjeet-blue/Will_Hero_Game"
+                                    target="_blank" rel="noopener noreferrer">
+                                    <span>GitHub</span>
+                                    <svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"
+                                        aria-hidden="true">
+                                        <path d="M7 17 17 7M7 7h10v10" />
+                                    </svg>
+                                </a>
+                                <a class="inline-ext-link" href="https://youtu.be/2g8IvmYp7SM" target="_blank"
+                                    rel="noopener noreferrer">
+                                    <span>Video Demo</span>
+                                    <svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"
+                                        aria-hidden="true">
+                                        <path d="M7 17 17 7M7 7h10v10" />
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills -->
+        <section class="section" id="skills" aria-labelledby="skills-heading">
+            <div class="container">
+                <div class="section-header" data-reveal>
+                    <span class="section-index" aria-hidden="true">03</span>
+                    <h2 id="skills-heading">Skills</h2>
+                </div>
+
+                <div class="skills-grid" data-reveal>
+                    <div class="skill-group">
+                        <h3>Languages</h3>
+                        <ul class="skill-items">
+                            <li>Python</li>
+                            <li>Java</li>
+                            <li>TypeScript</li>
+                            <li>JavaScript</li>
+                            <li>C++</li>
+                            <li>SQL</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-group">
+                        <h3>Artificial Intelligence</h3>
+                        <ul class="skill-items">
+                            <li>AI Agents</li>
+                            <li>Python ADK</li>
+                            <li>LLMs</li>
+                            <li>Prompt Engineering</li>
+                            <li>Machine Learning</li>
+                            <li>Deep Learning</li>
+                            <li>NLP</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-group">
+                        <h3>Cloud &amp; Data</h3>
+                        <ul class="skill-items">
+                            <li>Google Cloud Platform (GCP)</li>
+                            <li>BigQuery</li>
+                            <li>Protocol Buffers</li>
+                            <li>YAML</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-group">
+                        <h3>Backend</h3>
+                        <ul class="skill-items">
+                            <li>Java</li>
+                            <li>GraphQL</li>
+                            <li>REST APIs</li>
+                            <li>System Design</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-group">
+                        <h3>Frontend</h3>
+                        <ul class="skill-items">
+                            <li>Angular</li>
+                            <li>HTML</li>
+                            <li>CSS</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-group">
+                        <h3>Tools &amp; Practices</h3>
+                        <ul class="skill-items">
+                            <li>Git</li>
+                            <li>Linux</li>
+                            <li>CI/CD</li>
+                            <li>Integration Testing</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education -->
+        <section class="section" id="education" aria-labelledby="education-heading">
+            <div class="container">
+                <div class="section-header" data-reveal>
+                    <span class="section-index" aria-hidden="true">04</span>
+                    <h2 id="education-heading">Education</h2>
+                </div>
+
+                <div class="education-entry" data-reveal>
+                    <div class="timeline-meta">
+                        <time class="timeline-date">Jul 2020 &ndash; May 2024</time>
+                        <span class="timeline-location">New Delhi, India</span>
+                    </div>
+                    <div class="education-content">
+                        <h3>Indraprastha Institute of Information Technology (IIIT) Delhi</h3>
+                        <p class="degree-line">
+                            B.Tech in Computer Science and Artificial Intelligence
+                            <span class="sep" aria-hidden="true">&middot;</span>
+                            <strong>CGPA: 8.76/10</strong>
+                        </p>
+
+                        <dl class="edu-details">
+                            <div class="edu-detail-row">
+                                <dt>Teaching Assistant</dt>
+                                <dd>Data Structures &amp; Algorithms, Machine Learning</dd>
+                            </div>
+                            <div class="edu-detail-row">
+                                <dt>Selected Coursework</dt>
+                                <dd>Machine Learning, Deep Learning, Statistical ML, Data Structures &amp; Algorithms,
+                                    Operating Systems, Computer Networks, DBMS, Information Retrieval, Probability &amp;
+                                    Statistics</dd>
+                            </div>
+                        </dl>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Achievements & Interests -->
+        <section class="section" id="achievements" aria-labelledby="achievements-heading">
+            <div class="container">
+                <div class="section-header" data-reveal>
+                    <span class="section-index" aria-hidden="true">05</span>
+                    <h2 id="achievements-heading">Achievements &amp; Interests</h2>
+                </div>
+
+                <div class="two-col-editorial" data-reveal>
+                    <div class="editorial-col">
+                        <h3 class="col-title">Achievements</h3>
+                        <ul class="achievement-list">
+                            <li>
+                                <span class="achievement-kicker">Google Kick Start</span>
+                                <p>Global Rank <strong>697</strong> (Round F 2022) &amp; Global Rank
+                                    <strong>2371</strong> (Round A 2022)
+                                </p>
+                            </li>
+                            <li>
+                                <span class="achievement-kicker">CodeChef</span>
+                                <p>Maximum Rating <strong>1883</strong></p>
+                            </li>
+                            <li>
+                                <span class="achievement-kicker">Course Topper &middot; IIIT Delhi</span>
+                                <p>Operating Systems, Computer Networks, Computer Organization, and Probability &amp;
+                                    Statistics</p>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="editorial-col">
+                        <h3 class="col-title">Interests</h3>
+                        <div class="interests-prose">
+                            <p>
+                                Outside of engineering, I spend time on both court and board sports&mdash;especially
+                                basketball, cricket, volleyball, and football outdoors, along with chess, foosball, and
+                                pool indoors.
+                            </p>
+                            <p>
+                                Away from sports, I enjoy painting, long sessions of cinema and series, and listening to
+                                music across rock, pop, hip-hop, and electronic genres.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section class="section section-contact" id="contact" aria-labelledby="contact-heading">
+            <div class="container">
+                <div class="contact-panel" data-reveal>
+                    <div class="contact-lead">
+                        <span class="section-index" aria-hidden="true">06</span>
+                        <h2 id="contact-heading">Contact</h2>
+                        <p>
+                            Happy to connect on AI systems, Google Cloud engineering, developer tooling, or thoughtful
+                            conversations in technology.
+                        </p>
+                    </div>
+
+                    <div class="contact-methods">
+                        <div class="email-list">
+                            <div class="email-row">
+                                <div class="email-info">
+                                    <span class="email-label">Primary</span>
+                                    <a class="email-address"
+                                        href="mailto:harjeet20561@iiitd.ac.in">harjeet20561@iiitd.ac.in</a>
+                                </div>
+                                <button type="button" class="btn btn-subtle copy-email-btn"
+                                    data-copy-email="harjeet20561@iiitd.ac.in"
+                                    aria-label="Copy harjeet20561@iiitd.ac.in to clipboard">
+                                    <svg class="icon icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"
+                                        aria-hidden="true">
+                                        <rect x="9" y="9" width="13" height="13" rx="2" ry="2" />
+                                        <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+                                    </svg>
+                                    <svg class="icon icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                        aria-hidden="true">
+                                        <polyline points="20 6 9 17 4 12" />
+                                    </svg>
+                                    <span class="copy-label">Copy</span>
+                                </button>
+                            </div>
+
+                            <div class="email-row">
+                                <div class="email-info">
+                                    <span class="email-label">Personal</span>
+                                    <a class="email-address"
+                                        href="mailto:harjeetskyblue@gmail.com">harjeetskyblue@gmail.com</a>
+                                </div>
+                                <button type="button" class="btn btn-subtle copy-email-btn"
+                                    data-copy-email="harjeetskyblue@gmail.com"
+                                    aria-label="Copy harjeetskyblue@gmail.com to clipboard">
+                                    <svg class="icon icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"
+                                        aria-hidden="true">
+                                        <rect x="9" y="9" width="13" height="13" rx="2" ry="2" />
+                                        <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+                                    </svg>
+                                    <svg class="icon icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                        aria-hidden="true">
+                                        <polyline points="20 6 9 17 4 12" />
+                                    </svg>
+                                    <span class="copy-label">Copy</span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <ul class="contact-links" aria-label="External profiles">
+                            <li>
+                                <a class="inline-ext-link" href="https://www.linkedin.com/in/harjeet-singh-yadav/"
+                                    target="_blank" rel="noopener noreferrer">
+                                    <span>LinkedIn</span>
+                                    <svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"
+                                        aria-hidden="true">
+                                        <path d="M7 17 17 7M7 7h10v10" />
+                                    </svg>
+                                </a>
+                            </li>
+                            <li>
+                                <a class="inline-ext-link" href="https://github.com/harjeet-blue" target="_blank"
+                                    rel="noopener noreferrer">
+                                    <span>GitHub</span>
+                                    <svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"
+                                        aria-hidden="true">
+                                        <path d="M7 17 17 7M7 7h10v10" />
+                                    </svg>
+                                </a>
+                            </li>
+                            <li>
+                                <a class="inline-ext-link" href="https://twitter.com/harjeet_singh_7" target="_blank"
+                                    rel="noopener noreferrer">
+                                    <span>X / Twitter</span>
+                                    <svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"
+                                        aria-hidden="true">
+                                        <path d="M7 17 17 7M7 7h10v10" />
+                                    </svg>
+                                </a>
+                            </li>
+                            <li>
+                                <a class="inline-ext-link"
+                                    href="https://www.instagram.com/harjeet_skyblue?igsh=MWJwYzQ0dDBwNml3OQ=="
+                                    target="_blank" rel="noopener noreferrer">
+                                    <span>Instagram</span>
+                                    <svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"
+                                        aria-hidden="true">
+                                        <path d="M7 17 17 7M7 7h10v10" />
+                                    </svg>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p class="footer-note">&copy; 2026 Harjeet Singh Yadav &middot; Hyderabad, India</p>
+            <a class="back-to-top" href="#top">
+                <span>Back to top</span>
+                <svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M12 19V5M5 12l7-7 7 7" />
+                </svg>
+            </a>
+        </div>
+    </footer>
+
+    <div class="sr-only" id="live-status" role="status" aria-live="polite" aria-atomic="true"></div>
+
+    <script src="js/scripts.js" defer></script>
 </body>
 
 </html>
